@@ -1,0 +1,13 @@
+{
+  "name": "Unity Hub desktop (aktivasi lisensi)",
+  "image": "mcr.microsoft.com/devcontainers/base:debian-12",
+  "features": {
+    "ghcr.io/devcontainers/features/desktop-lite:1": {}
+  },
+  "forwardPorts": [6080],
+  "portsAttributes": {
+    "6080": { "label": "Desktop (noVNC)", "onAutoForward": "notify" }
+  },
+  "postCreateCommand": "bash .devcontainer/setup-unityhub.sh",
+  "hostRequirements": { "cpus": 2 }
+}
